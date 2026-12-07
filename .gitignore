@@ -1,0 +1,6 @@
+node_modules/
+dist/
+doc/
+tools/probe/out/
+tools/video/out/
+PLANNING.md

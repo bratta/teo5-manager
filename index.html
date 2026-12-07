@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TEO-5 Manager</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">TEO-5</span>
+          <span>Manager</span>
+        </div>
+        <nav class="tabs" aria-label="Sections">
+          <a href="#synth" data-view="synth">Synth</a>
+          <a href="#library" data-view="library">Library</a>
+          <a href="#patch" data-view="patch">Patch</a>
+        </nav>
+        <div class="device">
+          <div class="chip" id="device-chip" data-state="off" role="status">
+            <span class="dot" aria-hidden="true"></span>
+            <span id="device-model">Not connected</span>
+            <span id="device-detail" class="muted"></span>
+          </div>
+          <button id="connect" class="btn btn-primary">Connect</button>
+        </div>
+      </div>
+    </header>
+    <div id="support" class="page-banner" hidden></div>
+    <div id="task" class="taskbar" hidden>
+      <div class="taskbar-inner">
+        <span id="task-label"></span>
+        <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="task-bar"><div></div></div>
+        <span id="task-count" class="mono muted"></span>
+        <button id="task-stop" class="btn btn-sm">Stop</button>
+      </div>
+    </div>
+    <main class="page">
+      <div id="notice" class="notice" role="status" hidden></div>
+      <div id="view"></div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
